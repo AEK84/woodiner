@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-vazirmatn), Vazirmatn, Tahoma, Arial, sans-serif;
+  /* پالت چوبی */
+  --color-wood-50: #faf6f0;
+  --color-wood-100: #f3e9da;
+  --color-wood-200: #e5d0b1;
+  --color-wood-300: #d4b285;
+  --color-wood-500: #b08350;
+  --color-wood-600: #a16f3f;
+  --color-wood-700: #855a31;
+  --color-wood-800: #6e4a28;
+  --color-wood-900: #5a3d22;
+}
+
+html {
+  direction: rtl;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  line-height: 1.8;
+  letter-spacing: 0;
+  text-align: start;
+  background-color: var(--color-stone-100);
+  color: var(--color-stone-800);
+}
+
+/* ورودی‌ها: فونت ≥ 16px تا iOS هنگام فوکوس زوم نکند */
+input,
+textarea,
+select {
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+/* محتوای چپ‌به‌راست (اعداد فنی، فرمول، کد) */
+.ltr {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+}

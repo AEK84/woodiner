@@ -1,0 +1,16 @@
+# یادداشت‌های خصوصی پروژه — فقط محلی، در مخزن عمومی push نمی‌شوند (خواست کاربر)
+CLAUDE.md
+PLAN.md
+
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+# سرویس‌ورکر تولیدی serwist (هنگام build ساخته می‌شود)
+public/sw.js
+public/sw.js.map
+public/swe-worker-*.js
+next-env.d.ts
+.env*
+.DS_Store

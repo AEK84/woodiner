@@ -1,0 +1,34 @@
+{
+  "name": "woodiner",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "preview": "node scripts/serve-out.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@serwist/next": "^9.5.11",
+    "dexie": "^4.0.11",
+    "dexie-react-hooks": "^1.1.7",
+    "exceljs": "^4.4.0",
+    "hugeicons-react": "^0.4.0",
+    "mathjs": "^14.5.2",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "serwist": "^9.5.11"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5",
+    "vitest": "^3.2.0"
+  }
+}
