@@ -20,10 +20,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # فعال‌سازی خودکار GitHub Pages با حالت workflow (بدون نیاز به کلیک در Settings)
+      # Pages باید یک بار دستی فعال شده باشد (Settings ← Pages ← Source: GitHub Actions)
+      # فعال‌سازی خودکار (enablement) با GITHUB_TOKEN مجوز کافی ندارد و fail می‌شود
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/setup-node@v4
         with:
           node-version: 22
